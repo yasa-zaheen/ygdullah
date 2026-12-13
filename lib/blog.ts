@@ -20,6 +20,80 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "tampa-real-estate-2027-forecast",
+    title: "Tampa Real Estate in 2027: What to Expect as the Market Evolves",
+    excerpt:
+      "As we close out 2026, here's my honest take on where Tampa's housing market is headed and how buyers and sellers should prepare for the year ahead.",
+    content: `
+As 2026 wraps up, I've been reflecting on what an interesting year it's been for Tampa Bay real estate. We've seen shifts that few predicted, and 2027 is shaping up to bring its own set of opportunities and challenges.
+
+## Looking Back at 2026
+
+This year brought a healthier balance to our market. After years of frantic bidding wars, we finally saw:
+
+- **Inventory stabilization**: Listings stayed on market an average of 38 days, giving buyers time to make thoughtful decisions
+- **Price moderation**: Appreciation slowed to a sustainable 4-5% annually
+- **More seller flexibility**: Contingencies returned, and negotiations became standard again
+
+The buyers who purchased this year got fair deals. The sellers who priced correctly still moved their homes efficiently.
+
+## What I'm Watching for 2027
+
+### Interest Rates
+
+The Fed has signaled a cautious approach. I expect rates to hover in the mid-5% range through most of 2027. This is higher than the pandemic-era lows, but historically reasonable. Buyers who've been waiting for 3% rates need to adjust expectations—that era is behind us.
+
+### Population Growth
+
+Tampa Bay continues to attract newcomers. Remote work remains prevalent, and our combination of weather, affordability (relative to other metros), and job growth keeps drawing people from the Northeast and West Coast.
+
+This sustained demand provides a floor for home values. I don't anticipate significant price drops.
+
+### New Construction
+
+Builders are active in Pasco, Hillsborough, and Polk counties. If you're open to newer communities, 2027 will offer solid options. Incentives like rate buydowns and upgrades remain common as builders compete for buyers.
+
+### The Condo Market
+
+This deserves special attention. Florida's condo legislation has created challenges:
+
+- **Reserve requirements**: Many associations are levying special assessments
+- **Insurance costs**: Some buildings face premiums that make ownership impractical
+- **Lending restrictions**: Banks are scrutinizing condo financials more closely
+
+If you're considering a condo, due diligence is critical. Review reserve studies, understand upcoming assessments, and factor in true ownership costs.
+
+## My Advice for Buyers
+
+**Get pre-approved early.** Know exactly what you can afford before you start looking.
+
+**Don't try to time the market.** If you find the right home at a price that works, buy it. Waiting for prices to drop or rates to fall is a gamble that rarely pays off.
+
+**Consider emerging neighborhoods.** Areas like West Tampa, East Tampa, and parts of St. Pete are still undervalued relative to their potential.
+
+## My Advice for Sellers
+
+**Price correctly from day one.** Overpricing leads to stale listings and eventual price cuts. The data doesn't lie—work with your agent to set a competitive price.
+
+**Invest in presentation.** Professional photos, minor repairs, and staging still make a measurable difference in final sale price.
+
+**Be patient but realistic.** Good homes sell. If you're not getting showings, listen to the feedback.
+
+## The Bottom Line
+
+Tampa Bay remains a strong market for real estate. We're past the frenzy, which is healthy. 2027 will reward prepared buyers and realistic sellers.
+
+Whether you're thinking about buying, selling, or just curious about your home's value, I'm happy to have an honest conversation. No pressure, just real talk about your situation.
+
+Here's to a great 2027.
+    `,
+    image: unsplash("photo-1570129477492-45c003edd2be"),
+    category: "Market Update",
+    date: "December 12, 2026",
+    readTime: "6 min read",
+    author: { name: agent.name, title: agent.title },
+  },
+  {
     slug: "tampa-bay-housing-market-2024",
     title: "Tampa Bay Housing Market: What Buyers Need to Know in 2024",
     excerpt:
